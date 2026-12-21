@@ -10646,6 +10646,23 @@ package "luroa" {
         bundle sha256="6ba1feed52a32d7e9449de76cbba886a2329fd2f29617bc9b0a83f7ac4d43db7"
     }
 }
+package "fig" {
+    namespace "github.com/clab-lang"
+    upstream (url)"https://github.com/clab-lang/fig"
+    version "0.4.0" {
+        content_hash "dag-sha256:802d003c79f32ecca881acb537c8b4d88bfb0871f974413eac894de302b7f8a5"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/clab-lang/fig"
+            ref "v0.4.0"
+            commit_sha "41fc125353f13168464c5c399e2e1b9f36542b55"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="2474de8856e9a25bc39140fbb77c0dcecf7404db296a35871112bb8ad23d9612"
+    }
+}
 package "bytesequtils" {
     namespace "github.com/clonkk"
     upstream (url)"https://github.com/Clonkk/bytesequtils"
@@ -14853,6 +14870,19 @@ package "matter" {
 package "merenda" {
     namespace "github.com/elcritch"
     upstream (url)"https://github.com/elcritch/merenda"
+    version "0.38.6" {
+        content_hash "dag-sha256:8a1b5d0347cc874ceaa8589a3453a545891b3da601358fbe41904871246804a6"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/elcritch/merenda"
+            ref "v0.38.6"
+            commit_sha "4046d1e9725114f02526dd090a5ea26e53bef1a6"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="8ed06e819b51055a29b0c94b26460f9fb4442d8e3a9eebbedf68602b93fdea14"
+    }
     version "0.38.4" {
         content_hash "dag-sha256:7b288872874f9b7553a6569167875baea4ba4d0ff481075b63684840925e8ab5"
         provenance {
@@ -16830,6 +16860,23 @@ package "shapeshifter" {
         signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
         published_at "2026-12-12T21:40:41Z"
         bundle sha256="f4a7ab115d397991e298e06e76dd24ddbc1c829df7cabdc4b3520deeea1f1db2"
+    }
+}
+package "shapeshifter-nim" {
+    namespace "github.com/emilianomsilva"
+    upstream (url)"https://github.com/emilianomsilva/shapeshifter-nim"
+    version "0.5.4" {
+        content_hash "dag-sha256:342d2dfd0d69fde254068913458d64f7827076edbb92612c404bf4f43d235e4b"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/emilianomsilva/shapeshifter-nim"
+            ref "v0.5.4"
+            commit_sha "6f57cc834d1efeac9fe2aa1261775a4f662bbe6c"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="b45650db4feca6a8a23c506e52cb9de330dc827b778f32f695cff3207ea3fdc6"
     }
 }
 package "measures" {
@@ -20431,6 +20478,19 @@ package "pwnedpass" {
 package "retroui" {
     namespace "github.com/foxoman"
     upstream (url)"https://github.com/foxoman/retroui"
+    version "0.99.42" {
+        content_hash "dag-sha256:ced35c771eafce7378fcb48fe2ff942f15da8ac1bac01222304c5f0575e74d35"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/foxoman/retroui"
+            ref "v0.99.42"
+            commit_sha "05a1869c0fc33977a25dfb7e85427a603f4a61c0"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="bd00f0ced4d7540c8d8e8a10823fc8344108f7151cd1f2c863530cde7a32fb12"
+    }
     version "0.99.40" {
         content_hash "dag-sha256:7b4b26f34b11e42ec83f4a73a766ec371dae1a0154fffbe8b15a720ae90cd1cc"
         provenance {
@@ -31561,6 +31621,23 @@ package "nim_chacha20_poly1305" {
         bundle sha256="7a21913f159de09fe84b227dee2871831ffd489a19495fdcc08b1b0d647f2540"
     }
 }
+package "gettext_i18n" {
+    namespace "github.com/latz"
+    upstream (url)"https://github.com/Latz/nim_gettext_i18n"
+    version "0.6.0" {
+        content_hash "dag-sha256:c579f98e33542dd575a60e4a6ad5d6592e88db34b233003c1e4a5b70cbe59943"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/Latz/nim_gettext_i18n"
+            ref "v0.6.0"
+            commit_sha "2a7231615e4edcdfcf0e8c945d1c94bf23ee1588"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="703f3f17ce31cb2622e829cc549d4b1d69e5d25430054c645c33cbebc2a24db7"
+    }
+}
 package "nimrun" {
     namespace "github.com/lee-b"
     upstream (url)"https://github.com/lee-b/nimrun"
@@ -39697,6 +39774,19 @@ package "dynasm" {
         published_at "2026-10-30T12:15:07Z"
         bundle sha256="a9a28abd53e3bcc28a9eacb1a4501fc0508cca789d7bfe3dc93f57d1eca62e1d"
     }
+    version "0.0.0+commit-a10608a" {
+        content_hash "dag-sha256:17e8386b9e4c762d939005c517ed88a132349b26cee1f77c41e3a40ad8368f75"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/nimbase/dynasm-nim"
+            ref "HEAD"
+            commit_sha "a10608af9c72f2ecaea417a40ada307e29796ade"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="439944244f261e444bd3cb5a9e94fa8572547f989af72cf6eb4f65645a3d7dc0"
+    }
     version "0.0.0+commit-9cab62a" {
         content_hash "dag-sha256:622ef52bb3ba2881702c5706fda57732363ced754cc3083bbdf04c00ca74c189"
         provenance {
@@ -40894,6 +40984,19 @@ package "nssh" {
         signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
         published_at "2026-12-09T20:03:53Z"
         bundle sha256="450396338f4e4c7182a3cdc2ff7aa13cbab90e2f4cee590d421994f1b300c4e9"
+    }
+    version "0.0.0+commit-82a6012" {
+        content_hash "dag-sha256:95c8a3ecc590e468f2963314fed3d0f29b3524fb373d746c15ae1734edacec35"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/nimbase/nssh"
+            ref "HEAD"
+            commit_sha "82a6012d326e67d698cbb6a77b5954641bee28fc"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="e07ff146d760e6c63e43f18f67c757fc80b5a66632206da17a35417cbc0c8d31"
     }
     version "0.0.0+commit-428a017" {
         content_hash "dag-sha256:bb584d6c30ff7ed97a8d0b8c4e5ee63dba7c1d967ec7012bd8a9da7757689671"
@@ -43936,6 +44039,19 @@ package "StashTable" {
 package "guildenstern" {
     namespace "github.com/olliniinivaara"
     upstream (url)"https://github.com/olliNiinivaara/GuildenStern"
+    version "10.0.0" {
+        content_hash "dag-sha256:bfdcd88b8ea60c16cd2327e243cff8e47fbee0f7f01776464a0b28261bc5fb00"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/olliNiinivaara/GuildenStern"
+            ref "10.0.0"
+            commit_sha "5147d0cf02a5c32dfd3bba8a286d3f1c4d72e06d"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="d84f3f94f13608e15b495751eed02a7f3700ba0ea8b2fbf86c9dbd3bfaf5741a"
+    }
     version "9.0.2" {
         content_hash "dag-sha256:4ee0d022fbf528afc564b4283abfa637186d434c1c2c9f44d9f866cd8cb7da94"
         provenance {
@@ -44317,6 +44433,19 @@ package "blend2d" {
 package "boogie" {
     namespace "github.com/openpeeps"
     upstream (url)"https://github.com/openpeeps/boogie"
+    version "0.2.2" {
+        content_hash "dag-sha256:995f7f40b7f6ce3c77d88150448fab74ff9313e57772751f1b7962f3798f8c61"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/openpeeps/boogie"
+            ref "0.2.2"
+            commit_sha "377c02458e077842a680303495c9179fb3786b43"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="8e9bcce630876e25f8f50f9d1c98e0c9039d0e6a242a7ca4dff6f4d31a016c90"
+    }
     version "0.2.1" {
         content_hash "dag-sha256:a2b73092b9a56ab9fce0abe82df123c15b7900b27534f0f5fa245f595422a380"
         provenance {
@@ -46251,6 +46380,19 @@ package "impeller" {
 package "kapsis" {
     namespace "github.com/openpeeps"
     upstream (url)"https://github.com/openpeeps/kapsis"
+    version "0.5.1" {
+        content_hash "dag-sha256:607e9418bddaf21652977ac2dba4a6e3484adec753cfe5cdbe0ba3d37b332f93"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/openpeeps/kapsis"
+            ref "0.5.1"
+            commit_sha "b9b57e7306781f6506240322a3d28e5a9921e8d3"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="b53afea1e2bbd1e8a222203e4051a76cfe2ff123beefab0b77276ff7941a7dfe"
+    }
     version "0.5.0" {
         content_hash "dag-sha256:b367de00736ff99f09ea25849d1b229e8f5caa48ed82b4426cc698923f465239"
         provenance {
@@ -52218,6 +52360,19 @@ package "bgfxim" {
 package "clay_board_style_system" {
     namespace "github.com/puffball1567"
     upstream (url)"https://github.com/puffball1567/clay-board-style-system"
+    version "0.10.0" {
+        content_hash "dag-sha256:70eba793c3ec80c9c3d182309d9727ebdae70cbf5dfaf91c6fdc6812d48d40d9"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/puffball1567/clay-board-style-system"
+            ref "v0.10.0"
+            commit_sha "d12c12dc97a5163aa12e5510645af25a9a5b96ac"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="5211c8b00fe4adf496457c2620ce1ac28946c290cb777239f074fb179ce6a5b7"
+    }
     version "0.9.0" {
         content_hash "dag-sha256:ad0695c58fb342d8d1b301c4910cdf9711ca210435e690cfa86e1006d23cef84"
         provenance {
@@ -52976,6 +53131,19 @@ package "joubako" {
 package "koichiro" {
     namespace "github.com/puffball1567"
     upstream (url)"https://github.com/puffball1567/koichiro"
+    version "0.5.2" {
+        content_hash "dag-sha256:6169a02f7f8a8cae85cbd58a2a82b08e21a3fd6b3a77888541d97a361a052a94"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/puffball1567/koichiro"
+            ref "v0.5.2"
+            commit_sha "e4a105bd9106d72494cb11da174cb71cbab6d902"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="c0861a113f84e9c4112e5e1b27f5be34b7d92d59dd4e718fe8d61aa6353cf529"
+    }
     version "0.5.0" {
         content_hash "dag-sha256:fcc0a5eebbc8e02a16e7e8f4c36803b15201d8427f37c922bc32edad98a4df6b"
         provenance {
@@ -61293,6 +61461,19 @@ package "supra" {
 package "supranim" {
     namespace "github.com/supranim"
     upstream (url)"https://github.com/supranim/supranim"
+    version "0.1.14" {
+        content_hash "dag-sha256:8e6cbcd051d8ee6edcde0f440297e2a56a5ad0645cff636740754e71fb370997"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/supranim/supranim"
+            ref "0.1.14"
+            commit_sha "8be5e7dcbf5aabb0d0c59e3e774ded2789f3617c"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="60ff5dc4d2798cac788f64da9d5300d7b3a628517815e8c1bc895efec0bae690"
+    }
     version "0.1.13" {
         content_hash "dag-sha256:0071e4a6bf0dbed06ed128a971c129247a14675ee845c232ce29ed36260e42bb"
         provenance {
@@ -68458,6 +68639,19 @@ package "gdbmc" {
 package "nimrad" {
     namespace "github.com/vyrnexis"
     upstream (url)"https://github.com/Vyrnexis/NimRAD"
+    version "0.12.1" {
+        content_hash "dag-sha256:0d3fdd4aa18db1a710bfd117a463031ab55b2bf507dadf1abb5a9611ff5db548"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/Vyrnexis/NimRAD"
+            ref "v0.12.1"
+            commit_sha "24ad75ca989f52db08ecf11cfc72b61e2903ca08"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="249f5b1faa11aaf031b5b4c4dfb1b55c2b3c7ec5bb9e9e7ba6dca1e6a3bc721d"
+    }
     version "0.12.0" {
         content_hash "dag-sha256:ad8a565680af463bf64df0388219e84fe59dc319979dd9ed420a618d1e7896a6"
         provenance {
@@ -68566,6 +68760,19 @@ package "nimrad" {
 package "nimvcl" {
     namespace "github.com/vyrnexis"
     upstream (url)"https://github.com/Vyrnexis/nimvcl"
+    version "0.9.3" {
+        content_hash "dag-sha256:f223fade9adad65aadfdad33a7eaf01161f8f43a2996b3ca891412331128aa8d"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/Vyrnexis/nimvcl"
+            ref "v0.9.3"
+            commit_sha "837053971dedfcce81384924041c387f0737c2f8"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="15f18355d3a0e921fde809804ad000248b060eb64a15f678cf6198d0a3b3be54"
+    }
     version "0.9.0" {
         content_hash "dag-sha256:d50921598d3594441b2e89fc23a8625fb97336ac610a87c670439aa536d06cd7"
         provenance {
@@ -71882,6 +72089,19 @@ package "zws" {
 package "bearssl_tls" {
     namespace "github.com/zystem"
     upstream (url)"https://github.com/zystem/nim-bearssl-tls"
+    version "0.3.23" {
+        content_hash "dag-sha256:61e02720a7e5137dc99a10305f19d42c1b967d6f4607934b327686ccf3610d7d"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/zystem/nim-bearssl-tls"
+            ref "v0.3.23"
+            commit_sha "f42f620aaf98771008a3260a8cc15c1171d76dcb"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="53ee570c540f0a6aa059d67c362a512c48c7073a2593b38e76e5aae2a735d425"
+    }
     version "0.3.19" {
         content_hash "dag-sha256:7922f20477f6698cff6327c0c5639ac5c69ee68e47399b6270fe07515706d3b0"
         provenance {
@@ -72089,6 +72309,19 @@ package "nimgrpc" {
 package "posixglob" {
     namespace "github.com/zystem"
     upstream (url)"https://github.com/zystem/nim-posixglob"
+    version "0.1.8" {
+        content_hash "dag-sha256:a602ae8d4ce6a3244cfe7c9760d7b6f216d95c7397095c28432a87728a4307b3"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/zystem/nim-posixglob"
+            ref "v0.1.8"
+            commit_sha "443a242377d5d23f60588c9744da2b7d71b1bbe6"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="3af7b15d33dccc01b86a6778134d27fd600c9e8097b48b3650279ee2de9ec32c"
+    }
     version "0.1.7" {
         content_hash "dag-sha256:d2a013da32c8ba034428778d230d4df3f114a2819991344f9c0233db28cb0c24"
         provenance {
@@ -72119,6 +72352,19 @@ package "posixglob" {
 package "promlite" {
     namespace "github.com/zystem"
     upstream (url)"https://github.com/zystem/nim-promlite"
+    version "0.3.3" {
+        content_hash "dag-sha256:b8a0d9024edf16b22ec1ce899e76e426e5a2adfa055dd4e98fbe4c8c7ee0c2cf"
+        provenance {
+            kind "git"
+            url (url)"https://github.com/zystem/nim-promlite"
+            ref "v0.3.3"
+            commit_sha "305a7c495239ac0043093737105560dae24c6393"
+        }
+        attestation "milpa-vendored"
+        signed_by "https://github.com/coreyleavitt/tianguis (milpa-bot via GH OIDC)"
+        published_at "2026-12-21T14:25:09Z"
+        bundle sha256="b0b4d96dffbe9e68cb66e8fb155b951d98d2742598df661dc2806501ee105d3d"
+    }
     version "0.3.2" {
         content_hash "dag-sha256:58aaf8a176d211703168a4ef60983b1bae31f2fbbb01beea24760d9142c3c867"
         provenance {
